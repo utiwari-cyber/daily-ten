@@ -755,6 +755,244 @@
    "minutes": 13
   },
   {
+   "id": "the-righteous-mind-jonathan-haidt",
+   "genre": "psychology",
+   "title": "The Righteous Mind",
+   "author": "Jonathan Haidt",
+   "year": "2012",
+   "cover": "https://covers.openlibrary.org/b/id/7256782-M.jpg",
+   "link": "https://openlibrary.org/works/OL16568840W",
+   "hook": "Why do smart, decent people turn into screaming enemies the moment politics or religion comes up?",
+   "one_line": "Morality is driven by gut feelings and tribal instincts first, with reason merely acting as a clever lawyer trying to justify them.",
+   "for_you_if": "You want to understand why political polarization feels so impossible to fix right now.",
+   "pages": [
+    {
+     "title": "The Elephant and the Rider",
+     "paragraphs": [
+      "Imagine riding an enormous, powerful grey elephant across a busy city street. You sit on top holding the reins, feeling like you are entirely in charge of where the beast goes. But Jonathan Haidt argues that this everyday mental picture is completely backwards. We like to think of ourselves as rational creatures who carefully weigh the facts before making up our minds. In reality, our conscious reasoning is just that tiny rider perched atop a massive, emotional animal.",
+      "Haidt, a social psychologist, spent decades watching people argue about hot-button issues like abortion, taxes, and social norms. He noticed something frustrating: when smart people debate these topics, they almost never change each other's minds with clever logic. That is because the elephant makes up its mind in a split second based on gut feelings, cultural background, and immediate emotional reactions. The rider does not steer the elephant; instead, the rider's main job is simply to look around for excuses that justify whatever the elephant just decided to do.",
+      "This split-brain view of human nature explains why logical arguments bounce off our opponents like rubber darts. If you want to persuade someone, arguing with facts is like yelling at the rider while the elephant is already stampeding in the opposite direction. You have to appeal to the elephant first, offering warmth, respect, and emotional safety before any logical point can even be heard. It is a humbling realization that forces us to question our own intellectual honesty every single day."
+     ],
+     "takeaway": "Our emotions make split-second moral judgments, and our rational minds scramble afterward to invent excuses for them."
+    },
+    {
+     "title": "The Clever Lawyer in Your Head",
+     "paragraphs": [
+      "If the rider is not the king of our own minds, what on earth is it doing up there? Haidt suggests viewing the conscious mind less like a wise judge and much more like a hired press secretary or a slick defense attorney. Its full-time job is not to search for the objective truth about what is right and wrong. Its job is to construct a winning case that makes **our side** look virtuous and the opposing side look foolish, no matter what the actual facts might be.",
+      "Consider how we handle arguments in everyday life. When we want something to be true, we unconsciously ask ourselves, 'Can I believe this?' We only need a single shred of supportive evidence to say yes and slam the book shut. But when we encounter an idea we dislike, we ask a completely different question: 'Must I believe this?' We scrutinize every syllable, hunting for microscopic flaws to justify throwing the whole argument in the trash. We are brilliantly skilled at cherry-picking facts that flatter our pre-existing beliefs.",
+      "This defensive machinery turns us all into hypocrites without us ever realizing it. We easily spot the obvious biases in our political opponents while remaining completely blind to our own enormous blind spots. Haidt points out that expecting humans to be purely objective truth-seekers is like expecting cats to suddenly start barking. We are built for social survival and winning arguments, not for dispassionate philosophical inquiry."
+     ],
+     "takeaway": "Our reasoning is designed to win arguments and defend our reputations, not to discover objective moral truths."
+    },
+    {
+     "title": "The Taste Buds of the Soul",
+     "paragraphs": [
+      "Why do humans disagree so fiercely about what counts as a good and decent life? Haidt answers this by comparing human morality to a sense of taste. Just as human tongues have distinct receptors for sweet, sour, salty, bitter, and umami, our minds evolved with a set of distinct moral receptors. These built-in psychological systems help us navigate social life, cooperate in groups, and survive a dangerous ancient world.",
+      "For a long time, Western philosophers and psychologists tried to shrink morality down to a single principle, usually involving harm and fairness. They looked at human behavior through a very narrow lens, mostly studying WEIRD societies—Western, Educated, Industrialized, Rich, and Democratic. In these specific bubbles, people tend to think morality is entirely about whether someone got hurt or whether a rule was applied fairly to an individual. But if you step outside those affluent bubbles, you find that human morality is vastly richer and more complex.",
+      "Haidt realized that reducing all of morality to harm and fairness is like writing an entire cookbook using only the flavor of sugar. Different cultures, political tribes, and religious groups activate these different mental taste buds in wildly varying combinations. What tastes delicious and virtuous to a progressive urbanite might taste bitter or even disgusting to a traditional rural conservative. Recognizing this basic diversity is the first real step toward moving past useless outrage."
+     ],
+     "takeaway": "Just as our tongues have multiple taste receptors, our minds possess a diverse set of innate moral foundations."
+    },
+    {
+     "title": "Care, Fairness, and Liberty",
+     "paragraphs": [
+      "Let us look at the first three moral foundations that Haidt maps out, starting with the Care/Harm foundation. This sensitivity evolved from our long history as mammalian parents protecting vulnerable offspring. It makes us flinch when we see a child suffering, an animal abused, or a person bullied, and it forms the bedrock of our impulses toward kindness, charity, and universal human rights.",
+      "Next comes the Fairness/Cheating foundation, which grew out of the tricky evolutionary math of reciprocal altruism. How do you share food with a hunting partner without getting scammed? This system makes us intensely sensitive to proportionality, justice, and cheating. On the political left, fairness often means equality and ensuring everyone gets a safety net. On the political right, fairness often means proportionality—getting rewards that match your hard work and punishing slackers who try to freeload.",
+      "The third foundation is Liberty/Oppression, which emerged from the evolutionary dynamics of living in small groups where alpha bullies tried to dominate everyone else. This instinct makes human beings band together to resist tyranny, bossiness, and overreach. It is the emotional engine behind revolutions, protests, and the fierce American obsession with personal independence. Together, these three foundations form a powerful toolkit for evaluating human relationships and societal rules."
+     ],
+     "takeaway": "The foundations of care, fairness, and liberty shape how we judge kindness, reciprocity, and resistance to bullies."
+    },
+    {
+     "title": "Loyalty, Authority, and Sanctity",
+     "paragraphs": [
+      "While political liberals rely heavily on the first three foundations, conservatives draw upon three additional, often misunderstood foundations to build their moral world. The first of these is Loyalty/Betrayal. This ancient tribal instinct helped our ancestors form tight-knit coalitions that could out-compete rival groups. It makes us feel deep pride in our nation, family, or sports team, and fills us with righteous disgust toward traitors and turncoats.",
+      "Then there is the Authority/Subversion foundation, which helped humans navigate hierarchical social groups with leaders, followers, and stable roles. Far from just meaning blind obedience, this system values respect for tradition, maintaining social order, and fulfilling the duties tied to specific social stations. It is why many people feel a visceral sense of unease when traditional institutions like the family or religious organizations are casually mocked or dismantled.",
+      "Finally, the Sanctity/Degradation foundation is rooted in our evolutionary psychology of disgust and contamination. It allows humans to view certain objects, places, or acts as sacred, pure, and elevated, while others are filthy and degrading. This foundation shows up in religious rituals, dietary laws, and modern environmentalism. Together, these three binding foundations create strong social glue that holds large communities together through shared sacred values."
+     ],
+     "takeaway": "Conservatives use moral foundations of loyalty, authority, and sanctity that liberals often overlook or dismiss."
+    },
+    {
+     "title": "The Moral Matrix of Politics",
+     "paragraphs": [
+      "With these six moral foundations in hand, Haidt brilliantly explains the deep psychological divide between American liberals and conservatives. Liberals operate largely on a 'two-foundation morality,' focusing heavily on Care/Harm and Fairness/Cheating, while also showing strong support for Liberty/Oppression. When liberals look at society, their primary moral goal is protecting vulnerable individuals from harm and fighting against oppression or inequality.",
+      "Conservatives, on the other hand, build their worldview on a 'six-foundation morality.' They care about care and fairness, too, but they give equal weight to Loyalty, Authority, and Sanctity. This means a conservative sees society not merely as a collection of autonomous individuals who need protection, but as a fragile, interconnected social order that requires traditions, patriotism, and sacred norms to survive without descending into chaos.",
+      "This fundamental difference explains why political debates so often feel like ships passing in the night. When a liberal argues for a social policy based entirely on compassion, a conservative might oppose it because they feel it undermines traditional authority or national unity. Neither side is necessarily evil or stupid; they are simply running different moral software and tasting the world with different combinations of psychological receptors."
+     ],
+     "takeaway": "Liberals rely mostly on two moral foundations, whereas conservatives use all six, creating fundamentally different views of society."
+    },
+    {
+     "title": "We Are Born to Be Tribal",
+     "paragraphs": [
+      "Why do humans form such intensely loyal groups that treat outsiders with suspicion and hostility? Haidt tackles this by introducing a fascinating twist on evolutionary theory known as **group selection**. For decades, biologists insisted that evolution only worked at the level of the individual gene. But Haidt argues that human evolution operated on two levels simultaneously: selfish individuals win competitions within groups, but groups of altruistic, cooperative individuals almost always beat groups of selfish loners.",
+      "This dual nature means humans are a strange biological hybrid. We are mostly selfish chimpanzees, driven by personal ambition and status-seeking. But under the right conditions—such as shared threats, sacred rituals, or intense collective experiences—we can flip a psychological switch and become hive creatures. We lose our individual egos and experience deep joy and meaning by melting into a larger collective body.",
+      "Haidt calls this the 'hive switch.' Throughout history, humans have triggered this switch through religious worship, military combat, raving at rock concerts, and playing team sports. This tribal capacity is the secret behind both our greatest human achievements and our most horrifying atrocities. We evolved to be team players, and our deep need to belong to a righteous tribe shapes almost every political opinion we hold."
+     ],
+     "takeaway": "Humans are conditional hive creatures who can switch from selfish individuals to loyal tribal members under the right conditions."
+    },
+    {
+     "title": "Religion as a Social Glue",
+     "paragraphs": [
+      "Modern intellectuals often dismiss religion as a collection of silly superstitions or a primitive attempt to explain science. Haidt argues that this view completely misses the main point of religion. If you look at religion purely as a set of factual beliefs about the universe, it looks absurd. But if you look at religion as a brilliant evolutionary technology for building cohesive moral communities, it looks like a masterpiece.",
+      "Long before complex legal systems or police forces existed, religions used shared moral matrices, sacred rituals, and solemn oaths to bind large groups of strangers together. Believing in a god who watches your every move and punishes cheaters acts as an invisible social cement that deters bad behavior and encourages fierce cooperation. Religious rituals synchronize people's bodies and minds, making them feel an authentic sense of mystical unity with their neighbors.",
+      "This perspective helps explain why secular, highly individualistic societies sometimes struggle with loneliness, social fragmentation, and a lack of shared purpose. When communities lose their shared sacred narratives, they often find new ways to build secular hive-switch containers, sometimes turning extreme political ideologies or social movements into substitute religions complete with dogmas, heresies, and moral purity tests."
+     ],
+     "takeaway": "Religion evolved primarily as a social technology to bind human groups together through shared sacred rituals and moral codes."
+    },
+    {
+     "title": "Why We Can't Get Along",
+     "paragraphs": [
+      "Put all these pieces together, and you get a clear diagnostic picture of why modern political discourse is so broken. We live in ideological echo chambers where our inner lawyers constantly reassure us that our tribe is pure and the other side is corrupt. Because we view politics through the lens of sacred moral battles between absolute good and absolute evil, compromise starts to look like unforgivable treason.",
+      "Haidt uses the concept of the 'morality binds and blinds' to describe this tragic trap. The same moral matrices that unite our local tribe into a cooperative community simultaneously blind us to the moral insights of other groups. Liberals cannot understand why conservatives care so much about patriotism and tradition, while conservatives cannot understand why liberals show so little reverence for established authority and sacred boundaries.",
+      "This mutual incomprehension breeds toxic moral superiority. We assume that anyone who disagrees with us must be either morally depraved or hopelessly misinformed. Until we understand that our political opponents are responding to different, deeply ingrained moral foundations, our public debates will remain stuck in a destructive loop of mutual contempt and outrage."
+     ],
+     "takeaway": "Our moral matrices unite our own tribes while blinding us to the valid moral perspectives of our opponents."
+    },
+    {
+     "title": "The Elephant Still Rules",
+     "paragraphs": [
+      "In his final reflections, Haidt looks back at what studying the righteous mind actually changes. The book forces us to abandon the comforting fantasy that human beings are fundamentally rational creatures who can be argued into agreement. Instead, it offers a pragmatic roadmap for lowering the political temperature by acknowledging our shared evolutionary quirks, respecting different moral matrices, and remembering to talk to the elephant before arguing with the rider.",
+      "While the book is a masterclass in psychological synthesis, it is not without its flaws. Critics point out that Haidt's framework can sometimes lean toward a conservative bias, treating traditional moral foundations as natural necessities while occasionally minimizing how those same foundations have historically justified oppression and inequality. Furthermore, group selection remains a controversial theory among strict evolutionary biologists.",
+      "Even with these debates, The Righteous Mind remains an essential modern classic. It is worth reading because it transforms how you see your political opponents—turning them from cartoon villains into fellow human beings driven by different, coherent moral impulses. It is an indispensable guide for anyone who wants to survive the culture wars with their empathy and sanity intact."
+     ],
+     "takeaway": "The book brilliantly reframes our political divides, though some critics argue it leans too favorably toward traditional norms."
+    }
+   ],
+   "key_ideas": [
+    "The mind is split into an emotional elephant and a rational rider who acts as its defense attorney.",
+    "Morality is like taste, built upon six distinct psychological foundations rather than just harm and fairness.",
+    "Liberals rely mostly on care and fairness, while conservatives use all six foundations including loyalty and sanctity.",
+    "Humans are conditional hive creatures who evolved to cooperate within tribes and distrust outsiders.",
+    "Our moral matrices bind our groups together while blinding us to the wisdom of opposing viewpoints."
+   ],
+   "try_this": [
+    "Before arguing with someone, actively try to state their political or moral position in a way they would agree with.",
+    "Notice when your inner lawyer is cherry-picking facts to defend a knee-jerk emotional reaction.",
+    "Look for the moral foundation behind a political view you hate instead of assuming the person is acting in bad faith."
+   ],
+   "verdict": "The Righteous Mind is essential reading because it replaces political outrage with genuine psychological understanding, though its reliance on group selection remains debated among scientists.",
+   "words": 2092,
+   "minutes": 9
+  },
+  {
+   "id": "the-price-of-inequality-joseph-e-stiglitz",
+   "genre": "current_affairs",
+   "title": "The Price of Inequality",
+   "author": "Joseph E. Stiglitz",
+   "year": "2012",
+   "cover": "https://covers.openlibrary.org/b/id/9328023-M.jpg",
+   "link": "https://openlibrary.org/works/OL20662505W",
+   "hook": "Joseph E. Stiglitz uses economic analysis to show how extreme wealth concentration endangers modern democracy and economic stability.",
+   "one_line": "Rising inequality is a choice driven by politics and market rules that favor the rich at the expense of everyone else.",
+   "for_you_if": "You want to understand why economic growth has not benefited the majority of citizens.",
+   "pages": [
+    {
+     "title": "The 1 Percent's Dilemma",
+     "paragraphs": [
+      "Joseph E. Stiglitz, a Nobel laureate in economics and former chief economist of the World Bank, opens his book with a striking observation about modern society. While visiting Occupy Wall Street protests, he realized the slogan \"We are the 1 percent\" captured a profound economic reality. The top fraction of society captures the vast majority of income gains, leaving the rest to stagnate.",
+      "The central question Stiglitz answers is how this extreme imbalance happened and why it persists. Mainstream economic theory often suggests that markets naturally balance out and reward productivity fairly. Stiglitz argues the exact opposite: the American economic machine has been rigged through policy choices to funnel wealth upward.",
+      "This book is not just an academic exercise; it is an urgent warning. Stiglitz wrote it to expose the myths behind trickle-down economics and to show how soaring inequality destroys social trust, stunts economic growth, and undermines the foundations of democracy itself."
+     ],
+     "takeaway": "Extreme inequality is not an inevitable byproduct of capitalism, but the result of deliberate policy choices."
+    },
+    {
+     "title": "The Myth of Merit",
+     "paragraphs": [
+      "We love to believe that rich people got there purely through hard work and brilliance. Stiglitz dismantles this comforting fairy tale by separating wealth generated by **genuine innovation** from wealth captured through manipulation. Think of pioneers who invent life-saving drugs versus monopolists who lock consumers into inflated prices.",
+      "A massive share of top incomes comes from rent-seeking—extracting money from the economy without creating new value. Financial executives and corporate monopolists often collect colossal fortunes simply because the rules of the game let them skim profits off transactions they barely contribute to.",
+      "When markets are distorted by political favors, subsidies, and lax enforcement, success ceases to reflect actual social contribution. The richest individuals often sit atop economic bottlenecks, charging tolls on the rest of society rather than building a better mousetrap."
+     ],
+     "takeaway": "Much of top-tier wealth comes from extracting existing value through market power rather than creating new wealth."
+    },
+    {
+     "title": "Markets Without Rules",
+     "paragraphs": [
+      "Free-market fundamentalists preach that government intervention always ruins prosperity. Stiglitz proves this is a dangerous illusion by examining how deregulation actually worked in practice. Instead of creating a level playing field, removing rules gave powerful actors the freedom to exploit others.",
+      "The 2008 financial crisis stands as the ultimate monument to this failure. Wall Street institutions engaged in predatory lending, bundled toxic mortgages, and bet against their own customers. When the house of cards collapsed, ordinary citizens lost their homes and jobs, while the architects of the disaster received government bailouts.",
+      "Markets never exist in a vacuum; they require a framework of laws to function. When the powerful write those laws, the market predictably serves their interests. **Unfettered capitalism** inevitably breeds instability, crises, and extreme concentration of capital."
+     ],
+     "takeaway": "Deregulation does not liberate markets; it frees the powerful to impose costs on the rest of society."
+    },
+    {
+     "title": "The Productivity Illusion",
+     "paragraphs": [
+      "For decades, standard economic doctrine promised that if productivity rose, everyone's wages would rise alongside it. Stiglitz shows how this historic link was brutally severed in the late 1970s. While worker productivity continued to climb steadily year after year, typical wages flatlined.",
+      "Where did all that extra economic output go? Straight to the top. Corporate profits soared, executive compensation exploded into the stratosphere, and middle-class families had to take on massive debt just to maintain their standard of living or send their kids to college.",
+      "This decoupling exposes the hollow core of modern labor markets. Workers lost bargaining power as unions were systematically crushed and manufacturing jobs were outsourced. Without collective leverage, employees had to accept whatever stagnant pay corporations offered."
+     ],
+     "takeaway": "The historic link between worker productivity and rising wages was broken by deliberate political and corporate attacks on labor."
+    },
+    {
+     "title": "Social Immobility",
+     "paragraphs": [
+      "The American Dream promises that anyone, regardless of background, can climb the ladder of success with enough grit. Stiglitz reveals that the United States now has among the lowest levels of social mobility in the advanced industrial world. If you are born poor today, your chances of escaping poverty are remarkably grim.",
+      "This immobility creates a self-reinforcing caste system. Wealthy parents can afford elite private schools, unpaid internships, and affluent neighborhoods that insulate their children from hardship. Meanwhile, underfunded public schools in poorer districts trap disadvantaged youth in cycles of limited opportunity.",
+      "When starting points determine finishing lines, meritocracy becomes a cruel illusion. An unequal society wastes enormous human potential because brilliant minds born into poverty never get the chance to innovate or lead."
+     ],
+     "takeaway": "Extreme inequality destroys equality of opportunity, turning nations with high social mobility into rigid class societies."
+    },
+    {
+     "title": "Buying the Government",
+     "paragraphs": [
+      "Money buys influence, and influence buys more money. Stiglitz details how the financial sector and corporate giants captured the political process through campaign contributions, sophisticated lobbying, and the revolving door between regulatory agencies and private firms.",
+      "Politicians spend hours every day dialing for dollars from wealthy donors, inevitably aligning their priorities with the donor class rather than everyday voters. This dynamic explains why tax codes feature endless loopholes for hedge fund managers and fossil fuel conglomerates while public infrastructure crumbles.",
+      "When the political system becomes responsive only to the highest bidder, democracy decays into plutocracy. The state stops acting as a referee protecting the public interest and instead becomes an instrument for consolidating private fortunes."
+     ],
+     "takeaway": "Political inequality naturally follows economic inequality, as wealthy elites use their fortunes to capture the legislative process."
+    },
+    {
+     "title": "The Justice Deficit",
+     "paragraphs": [
+      "The legal system is supposed to treat everyone equally, but justice often carries a price tag. Stiglitz points out how corporate criminals routinely avoid jail time through deferred prosecution agreements and massive corporate fines, which are treated as mere costs of doing business.",
+      "Conversely, the criminal justice system cracks down hard on low-level offenders, locking up millions for nonviolent infractions. This double standard erodes public faith in the rule of law. When elites can break financial rules with impunity while ordinary people face harsh penalties, social cohesion frays.",
+      "A fair society requires accountability at every level. If the penalties for white-collar crime amount to a slap on the wrist, powerful actors have no incentive to respect regulations or ethical boundaries."
+     ],
+     "takeaway": "The rule of law has been distorted to offer immunity to financial elites while punishing ordinary citizens severely."
+    },
+    {
+     "title": "The Self-Defighting Economy",
+     "paragraphs": [
+      "Defenders of inequality often claim that focusing on redistribution kills economic growth. Stiglitz demonstrates the exact opposite: inequality is actually a primary cause of sluggish growth and economic instability. When wealth concentrates at the top, aggregate demand collapses.",
+      "Rich people save a much larger fraction of their income than middle-class and poor families, who spend almost every dollar they earn on basic needs. Shifting money away from the majority starves businesses of customers. An economy driven by consumer spending cannot thrive when consumers are broke.",
+      "Furthermore, underinvesting in public goods like education, health care, and technology—because the rich refuse to pay taxes—deprives the entire nation of the foundational ingredients for long-term prosperity."
+     ],
+     "takeaway": "Inequality starves the economy of consumer demand and public investment, ultimately choking off sustainable growth."
+    },
+    {
+     "title": "A Different Path Forward",
+     "paragraphs": [
+      "Stiglitz insists that our current predicament is not permanent. Because inequality is man-made, humans can unmake it through courageous and intelligent policy reforms. The alternative is continued social decay, deeper economic crises, and the erosion of democratic institutions.",
+      "The solution requires a comprehensive reform agenda: strengthening antitrust laws to smash monopolies, rewriting corporate governance to reward long-term value creation, restoring progressive taxation, and investing heavily in education and health care for all citizens.",
+      "We also need to reform campaign finance to get dark money out of politics. By changing the rules of the game, society can align economic efficiency with social justice, proving that a fairer economy can also be a more productive one."
+     ],
+     "takeaway": "Reversing inequality requires targeted reforms in taxation, market regulation, campaign finance, and public investment."
+    },
+    {
+     "title": "The Blueprint of an Era",
+     "paragraphs": [
+      "Joseph E. Stiglitz’s \"The Price of Inequality\" stands as a definitive economic critique of the early twenty-first century. By connecting microeconomic rent-seeking to macroeconomic instability and democratic decay, Stiglitz gives readers a rigorous framework to understand why modern capitalism feels so broken.",
+      "The book changed political discourse by shifting attention away from the idea that poverty is an individual failing and toward the structural design of the economy. It provided intellectual ammunition for modern progressive movements worldwide, challenging the long-reigning dominance of neoliberal ideology.",
+      "Its primary limitation lies in its policy optimism; Stiglitz assumes that entrenched political elites will willingly reform the very systems that made them rich. Despite this naive faith in legislative correction, the book remains an indispensable guide for anyone determined to understand the defining economic struggle of our time."
+     ],
+     "takeaway": "Stiglitz's masterwork diagnoses how rigged economic rules destroy democracy, offering a vital roadmap for systemic reform."
+    }
+   ],
+   "key_ideas": [
+    "Extreme inequality is driven by political rules and market distortions, not natural economic laws.",
+    "Rent-seeking and monopoly power allow elites to extract wealth without creating new value.",
+    "Deregulation and financialization triggered economic instability and the stagnation of wages.",
+    "Economic inequality translates directly into political capture and social immobility.",
+    "Reversing the trend requires progressive taxation, antitrust enforcement, and public investment."
+   ],
+   "try_this": [
+    "Examine your local community to identify public goods and services that have been underfunded or privatized.",
+    "Read about campaign finance reform proposals to see how political lobbying influences legislation in your country.",
+    "Discuss with a colleague how corporate governance structures affect wages and worker productivity."
+   ],
+   "verdict": "The book is worth reading because it offers a brilliant, rigorous breakdown of how modern economic rules favor the ultra-rich, though its faith in political reform can feel overly optimistic.",
+   "words": 1250,
+   "minutes": 5
+  },
+  {
    "id": "good-strategy-bad-strategy-richard-p-rumelt",
    "genre": "business",
    "title": "Good Strategy Bad Strategy",
